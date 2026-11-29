@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm MOHAN MAHESH BOGGAVARAPU</h1>
-<h3 align="center">Data to AI & Forward Deployed AI Engineer | Tech Entrepreneur | Open Source Contributor</h3>
+<h3 align="center"> Forward Deployed AI Engineer & Data to AI  | Tech Entrepreneur | Open Source Contributor</h3>
 
 
 
